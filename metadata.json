@@ -1,0 +1,6 @@
+{
+  "name": "ترازینو",
+  "description": "مدیریت مالی و حسابداری هوشمند شخصی و کسب‌وکارهای کوچک با تقویم شمسی، بودجه‌بندی، بدهی و طلب، مشاور تراز و خروجی اکسل و PDF فارسی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ترازینو</string>
+    <string name="currency_toman">تومان</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_transactions">تراکنش‌ها</string>
+    <string name="nav_accounts">حساب‌ها</string>
+    <string name="nav_reports">گزارش‌ها</string>
+    <string name="nav_advisor">مشاور تراز</string>
+    <string name="advisor_disclaimer">توجه: تحلیل‌های «مشاور تراز» صرفاً جنبه آموزشی و اطلاع‌رسانی دارند و جایگزین مشاوره رسمی مالیاتی، حقوقی یا سرمایه‌گذاری نیستند.</string>
+    <string name="biometric_title">ورود به ترازینو</string>
+    <string name="biometric_subtitle">برای دسترسی به اطلاعات مالی خود احراز هویت کنید</string>
+    <string name="biometric_negative">استفاده از رمز عبور</string>
+    <string name="file_provider_error">خطا در اشتراک‌گذاری فایل</string>
+</resources>
